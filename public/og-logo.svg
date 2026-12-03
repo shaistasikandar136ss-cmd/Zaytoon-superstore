@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FFF8E7"/>
+  <rect x="36" y="36" width="1128" height="558" rx="32" fill="#FAF3E0" stroke="#A5D6A7" stroke-width="2"/>
+  <g transform="translate(120, 195)">
+    <rect width="240" height="240" rx="48" fill="#2E7D32"/>
+    <path d="M84 92V74C84 54.118 100.118 38 120 38C139.882 38 156 54.118 156 74V92" stroke="#FFF8E7" stroke-width="12" stroke-linecap="round"/>
+    <rect x="52" y="88" width="136" height="114" rx="24" fill="#1B5E20"/>
+    <path d="M111 118C99 121.2 91 132 91 145C91 161 104 174 120 174C131 174 140.5 168 145 159C134 162.5 121.5 157 117 146C112.5 135 116 123 124.5 117C120 116.2 115.5 116.6 111 118Z" fill="#FFF8E7"/>
+    <path d="M135 108C146 112 153 122.5 153 134C141.5 134 131.8 126.5 128 115.5C130.2 112.4 132.5 110 135 108Z" fill="#C9A227"/>
+  </g>
+  <text x="410" y="280" fill="#1B5E20" font-family="Poppins, Arial, sans-serif" font-size="68" font-weight="700">Zaytoon Superstore</text>
+  <text x="410" y="344" fill="#2E7D32" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600">Shop Smart • Live Better</text>
+  <text x="410" y="408" fill="#4B5563" font-family="Inter, Arial, sans-serif" font-size="26">Clothing • Accessories • Organic Food • Fashion</text>
+  <rect x="410" y="446" width="360" height="4" rx="2" fill="#C9A227"/>
+</svg>
